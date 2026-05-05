@@ -1,0 +1,61 @@
+Dataset Inspection Report: SWaT A4 & A5 July 2019
+Overview
+The dataset is from the SWaT (Secure Water Treatment) testbed, a real-world industrial control system dataset used for cybersecurity research, anomaly detection, and process monitoring. This specific dataset covers Attacks A4 and A5 from July 20, 2019.
+
+File Details
+File Path: Datasets/SWaT.A4 & A5_Jul 2019/SWaT_dataset_Jul 19 v2.xlsx
+File Size: 5,566,022 bytes (~5.6 MB)
+Format: Excel spreadsheet (.xlsx)
+Dataset Structure
+Shape: 14,997 rows × 78 columns
+Rows: 14,997 data points
+Columns: 1 timestamp + 77 sensor/actuator readings
+Data Type: Time series with 1-second sampling interval
+Time Information
+Start Time: 2019-07-20 04:30:00 UTC
+End Time: 2019-07-20 08:39:59 UTC
+Duration: 4.17 hours
+Sampling Rate: 1 Hz (1 sample per second)
+Sensor Information
+Total Sensors: 77 numeric columns
+Sensor Types: Includes flow meters (FIT), level transmitters (LIT), pressure transmitters (PIT), motor valves (MV), level switches (LS), and pump statuses
+Process Stages: Data covers 6 process stages (P1-P6) of the water treatment plant
+Data Quality
+Missing Values: 165,034 total (approximately 13.8% of data)
+Most missing values are in one column (14,997 missing values)
+Other columns have minimal missing data (1 value each)
+Duplicates: 0 duplicate rows
+Data Types: All sensor readings converted to float64, timestamp as datetime64
+Statistical Summary
+The dataset contains sensor readings with varying ranges and distributions:
+
+Flow Sensors (FIT): Values range from 0 to ~4.4, with means around 0.74
+Level Sensors (LIT): Values range from ~491 to ~825, with means around 734
+Motor Valves (MV): Discrete values (0, 1, 2) indicating valve positions
+Pump Statuses: Mostly constant values (1 or 2) indicating operational status
+Pressure Sensors (PIT): Values in hundreds, indicating pressure readings
+Sample Data Structure
+The data is organized with:
+
+Column 1: Timestamp (ISO 8601 format)
+Columns 2-78: Sensor readings from different process stages
+Process stages include: Raw Water Intake (P1), Chemical Dosing (P2), Coagulation (P3), Filtration (P4), Disinfection (P5), and Backwash (P6)
+Additional Files in Dataset
+readme.docx: Likely contains detailed description and documentation
+SWaT data collection_20-07-2019 v2.pdf: Probably methodology and collection details
+SWaT_dataset_Jul 19.xlsx: Alternative version of the dataset
+Usage Notes
+This dataset is commonly used for:
+Industrial control system security research
+Anomaly detection algorithm development
+Process monitoring and fault diagnosis
+Machine learning on time series data
+The attacks (A4 and A5) involve specific cyber-physical attacks on the water treatment process
+Data preprocessing may be needed to handle missing values and normalize sensor readings
+Memory and Performance
+Memory Usage: ~9.4 MB in pandas DataFrame
+Load Time: Fast (Excel format with ~15K rows)
+Processing: Suitable for real-time analysis or batch processing
+This dataset provides a comprehensive view of a real industrial control system's operation under both normal and attack conditions, making it valuable for research in cybersecurity, process control, and data analytics.
+
+Grok Code Fast 1 • 1x
