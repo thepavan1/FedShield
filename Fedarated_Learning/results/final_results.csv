@@ -1,0 +1,5 @@
+Model,F1,AUC
+Centralized,0.3072,0.6008
+FedProx Clean,0.2581,0.6479
+FedAvg Attack,0.1462,0.6515
+Multi-Krum Defense,0.271,
